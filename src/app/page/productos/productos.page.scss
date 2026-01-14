@@ -1,0 +1,26 @@
+/* Estilos de ejemplo para el componente Productos (encapsulados con :host) */
+
+:host {
+    display: block;
+    .mi-fondo {
+        --background: #f6f8f9;
+        padding: 12px;
+    }
+    ion-title {
+        color: #c0392b;
+    }
+    .contenido {
+        background: #ffffff;
+        border-radius: 8px;
+        padding: 16px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    }
+    .contenido h2 {
+        margin: 0 0 8px 0;
+        color: #2c3e50;
+    }
+    .contenido p {
+        margin: 0;
+        color: #666666;
+    }
+}
